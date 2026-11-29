@@ -1,0 +1,20 @@
+
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/shorten"
+  to = "/.netlify/functions/shorten"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/s/*"
+  to = "/.netlify/functions/redirect?code=:splat"
+  status = 200
+  force = true
+  
