@@ -89,7 +89,6 @@ export default async function handler(req) {
     return json({ error: "Could not allocate short code" }, 503);
 
   } catch {
-    return json({ error: "Storage unavaila
-		ble" }, 503);
+    return json({ error: "Storage unavailable" }, 503);
   }
 		  }
